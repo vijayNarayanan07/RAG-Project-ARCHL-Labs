@@ -1,0 +1,10 @@
+langchain
+langchain_community
+langchain-openai
+langchain-groq
+python-dotenv
+fastapi
+uvicorn
+chromadb
+pypdf
+pydantic
